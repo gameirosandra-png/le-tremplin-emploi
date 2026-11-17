@@ -2,7 +2,18 @@
 
 Veille emploi : Product, Ops, IA et No-Code, remote depuis la France et français accepté.
 
-## Publication
+## Fonctionnement (depuis le 17/11/2026)
+
+La veille est centralisée dans une tâche planifiée Claude (« Le Tremplin — veille emploi centralisée », jours ouvrés à 8 h 07) :
+
+- sources : alertes e-mail (Indeed, Glassdoor, LinkedIn, Welcome to the Jungle, GetYourJob…), ATS et sites carrières (recherche web), entreprises cibles de la table Airtable Entreprises ;
+- référentiel unique : base Airtable « Veille emploi » (tables Annonces et Historique de veille), anti-doublons ;
+- chaque lundi : publication de l'édition hebdomadaire sur ce site (`editions/`, `data/annonces.json`) ;
+- le scénario Make « Trajectoire — Veille Airtable → app » importe ensuite les offres A/B dans Trajectoire.
+
+Le workflow GitHub Actions ci-dessous n'est plus planifié ; il reste lançable à la main.
+
+## Publication (ancien workflow, manuel)
 
 Vercel publie la branche main. Le workflow `.github/workflows/publier.yml` est prévu le lundi à 9 h Europe/Paris et peut être lancé manuellement, avec test_mode activé par défaut.
 

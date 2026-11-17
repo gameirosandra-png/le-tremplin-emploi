@@ -1,8 +1,7 @@
 name: LE TREMPLIN — publication hebdomadaire
 on:
-  schedule:
-    # Deux heures UTC couvrent 09:00 Europe/Paris été et hiver.
-    - cron: "0 7,8 * * 1"
+  # Planification désactivée le 17/11/2026 : la veille est centralisée dans la
+  # tâche planifiée Claude « Le Tremplin — veille emploi centralisée ».
   workflow_dispatch:
     inputs:
       test_mode:
