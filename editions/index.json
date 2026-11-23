@@ -1,6 +1,12 @@
 {
   "editions": [
     {
+      "date": "2026-11-23",
+      "title": "Le Tremplin — 23 novembre 2026",
+      "url": "/editions/2026-11-23.html",
+      "verification": "32 offres A/B suivies (6 A, 26 B), dont 9 nouvelles ce lundi ; 3 offres fermées retirées"
+    },
+    {
       "date": "2026-11-09",
       "title": "Le Tremplin — 9 novembre 2026",
       "url": "/editions/2026-11-09.html",
